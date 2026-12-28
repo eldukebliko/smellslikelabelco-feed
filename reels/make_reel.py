@@ -112,10 +112,19 @@ def mockup(tipo, fid):
     return out, (p.get("external") or {}).get("handle")
 
 
+def frase_impresa(tipo, it):
+    """La frase que lleva de verdad el producto. Prendas: la nueva (frase_ropa). Tazas: solo las ilustradas llevan la
+    nueva y está en productos_taza.json (frase_impresa); el resto de tazas y las velas llevan la original (28-dic-2026)."""
+    if tipo in ("sudadera", "camiseta"):
+        return it.get("frase_ropa", it["frase"])
+    datos = json.loads((AQUI / TIPOS[tipo][0]).read_text()).get(it["id"], {})
+    return datos.get("frase_impresa", it["frase"])
+
+
 def caption(tipo, nicho, it):
     o, nombre, tags = it["ocasion"], TIPOS[tipo][2], TIPOS[tipo][3]
     return (f"{videos.gancho(it).capitalize()}\n\n"
-            f"\"{it.get('frase_ropa', it['frase']) if tipo in ('sudadera', 'camiseta') else it['frase']}\" A funny {nombre}, the perfect {o.lower()}. Made to order in the USA.\n"
+            f"\"{frase_impresa(tipo, it)}\" A funny {nombre}, the perfect {o.lower()}. Made to order in the USA.\n"
             f"Shop more funny gifts: link in bio 👆\n\n"
             f"{HASHTAGS.get(nicho, '#funnygifts')} {tags} #giftideas #smellslikelabelco")
 

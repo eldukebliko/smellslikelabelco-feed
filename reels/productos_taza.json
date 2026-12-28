@@ -5,11 +5,13 @@
  },
  "of01": {
   "producto": "6ad6887bdc00409e690784fd",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Retired. Please Remove Me From This Thread."
  },
  "of02": {
   "producto": "6ad6887fdc00409e69078501",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Escaped. Tell No One Where I Went."
  },
  "of03": {
   "producto": "6ad688842f9eed4da1016f7b",
@@ -21,11 +23,13 @@
  },
  "of05": {
   "producto": "6ad6888c1cc8cbc9ce096c67",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Retired. Monday Is Just a Rumor Now."
  },
  "of06": {
   "producto": "6ad688902b511f9222060fa7",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Still Here. Nobody Knows Why."
  },
  "of07": {
   "producto": "6ad688941cc8cbc9ce096c76",
@@ -33,11 +37,13 @@
  },
  "of08": {
   "producto": "6ad6889a96792813e1008d65",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "New Job. Still Can't Find the Bathroom."
  },
  "of09": {
   "producto": "6ad6889f7d6e00db4507aeff",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "The Fun One Is Leaving. Good Luck, Everyone."
  },
  "of10": {
   "producto": "6ad688a32b511f9222060fc3",
@@ -45,23 +51,28 @@
  },
  "of11": {
   "producto": "6ad688a7d0043a10bc07f006",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Was on Mute. On Purpose."
  },
  "of12": {
   "producto": "6ad688ab6a4ea2b9ee07df5f",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Let's Circle Back (Never)"
  },
  "of13": {
   "producto": "6ad688af2b511f9222060fcd",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Meets Expectations. Barely."
  },
  "of14": {
   "producto": "6ad688b396792813e1008d80",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "My Desk Plant Is My Favorite Coworker"
  },
  "of15": {
   "producto": "6ad688b8dc00409e69078542",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Professional From the Waist Up"
  },
  "of17": {
   "producto": "6ad688bcdc00409e69078545",
@@ -69,7 +80,8 @@
  },
  "of18": {
   "producto": "6ad688c36a4ea2b9ee07df6c",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Retired. Will No Longer Fix Your Spreadsheet."
  },
  "of19": {
   "producto": "6ad688c7dc00409e6907854d",
@@ -161,7 +173,8 @@
  },
  "pr02": {
   "producto": "6ad68926d0043a10bc07f057",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Teacher. Counting Down to June Since August."
  },
  "pr03": {
   "producto": "6ad6892ad0120357c40e40e0",
@@ -173,19 +186,23 @@
  },
  "pr05": {
   "producto": "6ad6893396ff1d5b130a1d0e",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I'll Need That in Writing"
  },
  "pr06": {
   "producto": "6ad68937d0120357c40e40e6",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Yes, He Bit Me. Yes, I Still Love Him."
  },
  "pr07": {
   "producto": "6ad6893b96ff1d5b130a1d12",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Know Your Secrets and Your Real Hair Color"
  },
  "pr08": {
   "producto": "6ad6894096ff1d5b130a1d18",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "You Haven't Been Flossing. I Can Tell."
  },
  "pr09": {
   "producto": "6ad68944d0043a10bc07f06d",
