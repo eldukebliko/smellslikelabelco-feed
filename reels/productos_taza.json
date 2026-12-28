@@ -85,7 +85,8 @@
  },
  "of19": {
   "producto": "6ad688c7dc00409e6907854d",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Last Day. Took the Good Stapler."
  },
  "of20": {
   "producto": "6ad688cc1cc8cbc9ce096c95",
@@ -210,7 +211,8 @@
  },
  "pr10": {
   "producto": "6ad689486a4ea2b9ee07dfc6",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Doctor. But Not the Useful Kind."
  },
  "cu01": {
   "producto": "6ad6894d2b511f922206103a",
@@ -238,19 +240,23 @@
  },
  "cu07": {
   "producto": "6ad68966d0120357c40e40ff",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Twenty-One and Already Regretting It"
  },
  "cu08": {
   "producto": "6ad6896ad0120357c40e4101",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "My Knees Are Older Than Me"
  },
  "cu09": {
   "producto": "6ad6896f271c4145b5007c2a",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "My Birthday Wish Was a Nap"
  },
  "cu10": {
   "producto": "6ad68975d0043a10bc07f093",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Aged Like Cheese, Not Wine"
  },
  "bo01": {
   "producto": "6ad689792b511f922206104c",
@@ -282,11 +288,13 @@
  },
  "bo08": {
   "producto": "6ad6899a2b511f922206107c",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Said Yes Before He Finished the Question"
  },
  "bo09": {
   "producto": "6ad6899e7d6e00db4507af99",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "One Year Down. Forever to Go. Send Help."
  },
  "bo10": {
   "producto": "6ad689a32b511f9222061082",
@@ -310,11 +318,13 @@
  },
  "fa05": {
   "producto": "6ad689bb7d6e00db4507afb9",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Survived Your Teenage Years"
  },
  "fa06": {
   "producto": "6ad689bf6a4ea2b9ee07e02a",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "New Dad. I Have Seen Things."
  },
  "fa07": {
   "producto": "6ad689c4d0120357c40e4176",
@@ -334,35 +344,43 @@
  },
  "ca01": {
   "producto": "6ad689d56a4ea2b9ee07e036",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "We Own a House Now. We Sit on the Floor."
  },
  "ca02": {
   "producto": "6ad689da2b511f922206109c",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Homeowner (The Bank Disagrees)"
  },
  "ca03": {
   "producto": "6ad689dfd0043a10bc07f11c",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "No More Landlord. Now Everything Is My Fault."
  },
  "ca04": {
   "producto": "6ad689e36a4ea2b9ee07e06a",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Moved In Two Years Ago. Still Unpacking."
  },
  "ca05": {
   "producto": "6ad689e86a4ea2b9ee07e07b",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Just One Quick Trip to the Hardware Store"
  },
  "ca06": {
   "producto": "6ad689edd0120357c40e41d0",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "My Plants Are Alive. Somehow."
  },
  "ca07": {
   "producto": "6ad689f296ff1d5b130a1dde",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Dog Hair Is a Fabric Now"
  },
  "ca08": {
   "producto": "6ad689f77d6e00db4507b019",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Live Here. The Cat Owns It."
  },
  "ca09": {
   "producto": "6ad689fc7d6e00db4507b021",
@@ -370,7 +388,8 @@
  },
  "ca10": {
   "producto": "6ad68a012b511f92220610d8",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "We Painted It Ourselves. We're No Longer Speaking."
  },
  "am01": {
   "producto": "6ad68a062f9eed4da10170b3",
@@ -386,11 +405,13 @@
  },
  "am04": {
   "producto": "6ad68a13271c4145b5007cb6",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Still Friends After That Road Trip"
  },
  "am05": {
   "producto": "6ad68a177d6e00db4507b04d",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "Long Distance Best Friend. Still Answers at 3 AM."
  },
  "am06": {
   "producto": "6ad68a1cdc00409e69078649",
@@ -398,11 +419,13 @@
  },
  "am07": {
   "producto": "6ad68a207d6e00db4507b05a",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "I Have Boundaries Now. Please Leave."
  },
  "am08": {
   "producto": "6ad68a247d6e00db4507b05e",
-  "publicado": true
+  "publicado": true,
+  "frase_impresa": "10,000 Steps. All of Them to the Fridge."
  },
  "am09": {
   "producto": "6ad68a2896792813e1008ea2",
